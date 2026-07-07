@@ -18,7 +18,6 @@ function App() {
     <div className="app-container">
       <header className="header">
         <h1>Student Directory</h1>
-        {/* Bonus Requirement: Counter */}
         <div className="counter-badge">
           Total Registered: {students.length}
         </div>

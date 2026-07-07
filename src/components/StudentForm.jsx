@@ -7,21 +7,19 @@ function StudentForm({ onAddStudent }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     
-    // Basic validation
     if (name.trim() === '' || course.trim() === '') {
       alert('Both fields are required.');
       return;
     }
 
     const newStudent = {
-      id: crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(), // Best practice for unique IDs
+      id: crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(), 
       name: name.trim(),
-      course: course.trim().toUpperCase() // Standardize course formatting
+      course: course.trim().toUpperCase() 
     };
 
     onAddStudent(newStudent);
     
-    // Reset form
     setName('');
     setCourse('');
   };
